@@ -2,4 +2,4 @@
 - [x] Create a new file
 - [x] Make our first commit
 - [x] Fix this typo 
-- [ ] Change the editor to nano 
+- [x] Change the editor to nano 
